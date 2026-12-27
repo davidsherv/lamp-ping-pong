@@ -1,8 +1,6 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: Century College
-// Engineer: Tommy Hjelmgren, David Shervheim, and Sampson Romain
-// 
+// Engineer: David Shervheim and others
 // Create Date: 04/19/2026 01:26:06 PM
 // Design Name: Lamp Ping Pong
 // Module Name: lampPingPong
